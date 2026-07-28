@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: causalpy
-  version: "0.8.1"
+  version: "0.9.0"
   python_min: "3.11"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: c3bed7cb736c33c970f3430900d2647af6e2962da31ba4e5cc31f21e0a0be578
+  sha256: 836a79a877b1fef6914df81d311dc576b805f0f38882d5affb3c45c1473821d4
 
 build:
   number: 0
@@ -29,8 +29,9 @@ requirements:
     - arviz >=0.14.0,<0.24.0
     - python-graphviz
     - ipython !=8.7.0
+    - jinja2
     - matplotlib-base >=3.5.3
-    - numpy <2.4
+    - numpy
     - pandas
     - patsy
     - pymc >=5.15.1,<6
@@ -49,7 +50,7 @@ tests:
       pip_check: true
       python_version:
         - ${{ python_min }}.*
-        - 3.*
+        - "*"
 
 about:
   summary: Causal inference for quasi-experiments in Python
