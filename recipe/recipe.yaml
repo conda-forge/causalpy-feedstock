@@ -29,8 +29,9 @@ requirements:
     - arviz >=0.14.0,<0.24.0
     - python-graphviz
     - ipython !=8.7.0
+    - jinja2
     - matplotlib-base >=3.5.3
-    - numpy <2.4
+    - numpy
     - pandas
     - patsy
     - pymc >=5.15.1,<6
@@ -49,7 +50,7 @@ tests:
       pip_check: true
       python_version:
         - ${{ python_min }}.*
-        - 3.*
+        - "*"
 
 about:
   summary: Causal inference for quasi-experiments in Python
